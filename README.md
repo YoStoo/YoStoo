@@ -16,6 +16,10 @@ A Keras neural network that estimates medical insurance bills (test MAE `$2,359`
 
 A Random Forest model (81.6% accuracy) served with FastAPI, shipped as a Docker image on Docker Hub, with Kubernetes manifests and CI.
 
+**[House Price Prediction API](https://github.com/YoStoo/house-price-api)**
+
+A FastAPI service that serves a pre-trained Random Forest house-price model, with Pydantic validation, a `/predict` endpoint, and health and model-info routes.
+
 ## Skills
 
 Python, JavaScript, Claude API, tool calling, evals, prompt engineering, SQL, FastAPI, scikit-learn, Keras, TensorFlow, Docker, Docker Hub, Kubernetes, Git, GitHub Actions, Cloudflare Workers
